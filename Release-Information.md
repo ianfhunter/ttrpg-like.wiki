@@ -9,13 +9,19 @@
 
 # v0.0.2 - DM Screen
 - A DM can open a game with N slots.
-- The DM can build a Dungeon room in PMs
-- The DM can place the characters and monsters
+- The DM can build a Dungeon room in private
+- The DM can place the monsters
+- Players spawn near doors in marching order
 
 # v0.0.3 - Combat
 - DMs can set ACs and Health
 - Players can roll dice to hit a monster
 - Players can roll dice to damage a monster
+
+# v0.0.4 - Rooms
+- Multiple entrances, exits
+- Rooms persist when revisited
+- Stairs for Dungeon Entrance, Chest for Dungeon Goal
 
 # Future Releases
 - Multi-level dungeons / sky & underground levels
