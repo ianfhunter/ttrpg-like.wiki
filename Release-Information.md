@@ -22,6 +22,7 @@
 - Multiple entrances, exits
 - Rooms persist when revisited
 - Stairs for Dungeon Entrance, Chest for Dungeon Goal
+- generate minimap of visisted rooms
 
 # Future Releases
 - Multi-level dungeons / sky & underground levels
